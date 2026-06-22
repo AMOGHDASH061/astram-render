@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded runtime data
+backend/app/data/uploads/
+backend/app/data/chroma/
+
+# Keep model only if small enough for GitHub
+# If model is too large, use Git LFS
